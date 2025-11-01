@@ -1,0 +1,194 @@
+**index.html**
+```html
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Muhamad Dana Afriansyah — Personal Website</title>
+  <meta name="description" content="Muhamad Dana Afriansyah — Geodesi student & entrepreneur" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="wrap">
+    <header class="fade-up delay-100">
+      <div class="brand">
+        <div class="logo">MD</div>
+        <div>
+          <h1>Muhamad Dana Afriansyah</h1>
+          <p class="lead">Orang yang sangat senang berbisnis dan membuka usaha dalam segala bidang</p>
+        </div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <nav class="fade-up delay-200">
+          <a href="#about">Tentang</a>
+          <a href="#projects">Proyek</a>
+          <a href="#contact">Kontak</a>
+        </nav>
+        <button id="themeToggle" class="btn">Toggle Mode</button>
+      </div>
+    </header>
+
+    <main>
+      <div>
+        <div class="card hero fade-up delay-200">
+          <div class="intro">
+            <div class="avatar">MD</div>
+            <div class="about">
+              <small>Mahasiswa Teknik Geodesi</small>
+              <p style="margin:6px 0 0 0">Saya kelahiran tahun 2000, saya bisa merancang dan menjalankan bisnis maupun usaha secara teliti dan on target.</p>
+            </div>
+          </div>
+
+          <section id="about" class="fade-up delay-300">
+            <h2>Tentang Saya</h2>
+            <p class="muted">Saya adalah seorang yang antusias terhadap dunia bisnis dan entrepreneurship. Dengan latar belakang kuliah di Teknik Geodesi, saya menggabungkan keterampilan teknis dan jiwa bisnis untuk merancang usaha yang terukur dan berorientasi hasil.</p>
+          </section>
+
+          <section id="education" class="fade-up delay-300">
+            <h2>Pendidikan</h2>
+            <p class="muted">Sedang menempuh studi di bidang Teknik Geodesi. Minat kuat pada aplikasi praktis geodesi dalam proyek infrastruktur dan solusi bisnis.</p>
+          </section>
+
+          <section id="projects" class="fade-up delay-300">
+            <h2>Proyek & Ide Usaha</h2>
+            <div class="projects">
+              <div class="proj">
+                <div class="meta">
+                  <strong>Usaha Ritel Mini</strong>
+                  <small>Konsep: Ritel neighborhood, manajemen stok sederhana</small>
+                </div>
+                <div class="meta" style="text-align:right"><small>On-going</small></div>
+              </div>
+
+              <div class="proj">
+                <div class="meta">
+                  <strong>Jasa Konsultasi Geodesi Ringan</strong>
+                  <small>Konsep: survey kecil, pemetaan lahan untuk UMKM</small>
+                </div>
+                <div class="meta" style="text-align:right"><small>Planned</small></div>
+              </div>
+
+            </div>
+          </section>
+
+        </div>
+
+        <div class="card fade-up delay-300" style="margin-top:18px">
+          <h2>Publikasi & Catatan</h2>
+          <p class="muted">Di sini kamu bisa menambahkan link paper, artikel blog, atau catatan proyek. (Kosongkan jika belum ada).</p>
+        </div>
+      </div>
+
+      <aside class="side">
+        <div class="card fade-up delay-200">
+          <h2>Kontak</h2>
+          <div class="contact-list">
+            <div class="contact-item">
+              <strong>Email</strong>
+              <div class="muted">danaafr001@gmail.com</div>
+            </div>
+            <div class="contact-item">
+              <strong>Bidang</strong>
+              <div class="muted">Teknik Geodesi • Pengusaha</div>
+            </div>
+            <div class="contact-item">
+              <strong>Visi singkat</strong>
+              <div class="muted">Menjalankan usaha yang terukur, on-target, dan berdampak.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card fade-up delay-300" style="margin-top:16px">
+          <h2>Download CV</h2>
+          <p class="muted">Sertakan file CV (PDF) di folder yang sama lalu sesuaikan tautan di bawah.</p>
+          <a class="btn" href="#">Unduh CV (placeholder)</a>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="fade-up delay-400">© 2025 Muhamad Dana Afriansyah — Dibuat dengan template yang dapat dikustomisasi.</footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+```
+
+**styles.css**
+```css
+:root{
+  --bg:#101215;
+  --panel:#141418;
+  --muted:#bfc3c6;
+  --accent-from:#cfcfcf;
+  --accent-to:#8f8f8f;
+  --glass: rgba(255,255,255,0.03);
+  --glass-2: rgba(255,255,255,0.02);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;font-family:Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  background: linear-gradient(180deg,var(--bg),#0b0b0c 60%);
+  color:#e6e6e6; -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;padding:32px;
+}
+.wrap{max-width:1000px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:28px}
+.brand{display:flex;align-items:center;gap:14px}
+.logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent-from),var(--accent-to));display:flex;align-items:center;justify-content:center;font-weight:700;color:#111}
+h1{margin:0;font-size:1.5rem}
+p.lead{margin:0;color:var(--muted)}
+nav{display:flex;gap:10px}
+nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-size:0.95rem}
+nav a:hover{background:var(--glass)}
+main{display:grid;grid-template-columns:1fr 340px;gap:24px}
+.card{background:linear-gradient(180deg,var(--panel), rgba(255,255,255,0.02));padding:20px;border-radius:var(--radius);box-shadow: 0 6px 18px rgba(0,0,0,0.6);}
+.hero{display:flex;flex-direction:column;gap:14px}
+.intro{display:flex;align-items:center;gap:16px}
+.avatar{width:110px;height:110px;border-radius:12px;background:linear-gradient(135deg,var(--accent-to),var(--accent-from));display:flex;align-items:center;justify-content:center;font-weight:700;color:#111;font-size:1.15rem}
+.about{display:flex;flex-direction:column}
+.about small{color:var(--muted)}
+section{margin-top:18px}
+h2{margin:0 0 8px 0;font-size:1.05rem}
+.muted{color:var(--muted);font-size:0.95rem}
+.projects{display:grid;gap:10px}
+.proj{padding:12px;border-radius:10px;background:var(--glass-2);display:flex;justify-content:space-between;align-items:center}
+.proj .meta{display:flex;flex-direction:column}
+.proj small{color:var(--muted)}
+.side .contact-list{display:flex;flex-direction:column;gap:10px}
+.contact-item{padding:12px;border-radius:10px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));}
+footer{margin-top:26px;color:var(--muted);font-size:0.9rem;text-align:center}
+.fade-up{transform:translateY(10px);opacity:0;animation:up 600ms ease forwards}
+.delay-100{animation-delay:100ms}
+.delay-200{animation-delay:200ms}
+.delay-300{animation-delay:300ms}
+@keyframes up{to{transform:none;opacity:1}}
+@media (max-width:880px){main{grid-template-columns:1fr}header{flex-direction:column;align-items:flex-start}.brand{margin-bottom:10px}}
+.dark-mode{--bg:#08090a;--panel:#0b0c0d;--muted:#b8bcc0;--glass:rgba(255,255,255,0.02)}
+.btn{display:inline-block;padding:8px 12px;border-radius:10px;background:transparent;border:1px solid rgba(255,255,255,0.04);cursor:pointer}
+```
+
+**script.js**
+```js
+const toggle = document.getElementById('themeToggle');
+const current = localStorage.getItem('md_theme') || 'semi';
+if(current === 'dark') document.body.classList.add('dark-mode');
+
+toggle.addEventListener('click', ()=>{
+  const isDark = document.body.classList.toggle('dark-mode');
+  localStorage.setItem('md_theme', isDark ? 'dark' : 'semi');
+});
+
+document.querySelectorAll('nav a').forEach(a=>{
+  a.addEventListener('click', e=>{
+    e.preventDefault();
+    const id = a.getAttribute('href').slice(1);
+    const el = document.getElementById(id);
+    if(el) el.scrollIntoView({behavior:'smooth',block:'start'});
+  });
+});
+```
